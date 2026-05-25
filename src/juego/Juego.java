@@ -8,6 +8,7 @@ public class Juego extends InterfaceJuego
 {
 	// El objeto Entorno que controla el tiempo y otros
 	private Entorno entorno;
+	Personaje personaje;
 	
 	// Variables y métodos propios de cada grupo
 	// ...
@@ -19,6 +20,7 @@ public class Juego extends InterfaceJuego
 		
 		// Inicializar lo que haga falta para el juego
 		// ...
+		personaje = new Personaje(entorno.ancho()/2, entorno.alto());
 
 		// Inicia el juego!
 		this.entorno.iniciar();
@@ -34,6 +36,7 @@ public class Juego extends InterfaceJuego
 	{
 		// Procesamiento de un instante de tiempo
 		// ...
+		personaje.dibujar(entorno);
 		
 	}
 	
